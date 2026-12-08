@@ -1,0 +1,3 @@
+3 even degree 6 10 odd degree 7 8 address checks 14400
+5 even degree 8 14 odd degree 7 9 address checks 14400
+{'quadric_points': 120, 'even_sextic_sum_zero': True, 'frobenius_relations': 4} seconds 1.688377656999819

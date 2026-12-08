@@ -1,0 +1,29 @@
+degree 0 global 1 clock 1 checks 120
+degree 1 global 4 clock 4 checks 480
+degree 2 global 10 clock 9 checks 1200
+degree 3 global 20 clock 12 checks 2400
+degree 4 global 35 clock 15 checks 4200
+degree 5 global 56 clock 15 checks 6720
+degree 6 global 60 clock 15 checks 10080
+degree 7 global 60 clock 15 checks 14400
+degree 8 global 60 clock 15 checks 19800
+degree 9 global 60 clock 15 checks 26400
+mixed [{'degrees': [2, 3], 'global_rank': 30, 'clock_rank': 21}, {'degrees': [4, 5], 'global_rank': 91, 'clock_rank': 30}, {'degrees': [6, 7], 'global_rank': 120, 'clock_rank': 30}] exact selectors {'pair_selector': 14400, 'signed_selector': 14400, 'vertex_selector': 14400}
+F_3[phi] [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_5:phi=3 [1, 4, 10, 20, 35, 52, 59, 60, 60, 60]
+F_7[phi] [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_11:phi=4 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_11:phi=8 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_13[phi] [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_19:phi=5 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_19:phi=15 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_23[phi] [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_29:phi=6 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_29:phi=24 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_31:phi=13 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_31:phi=19 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_37[phi] [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_41:phi=7 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_41:phi=35 [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+F_43[phi] [1, 4, 10, 20, 35, 56, 60, 60, 60, 60]
+wall 5.156136031000187
