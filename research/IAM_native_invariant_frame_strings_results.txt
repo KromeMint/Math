@@ -1,0 +1,4 @@
+group_products 14400
+hull_residue_classes 4 conjugate_intersection 1 integral_core_classes 16 of 64
+checks {'basis_and_inverse': 480, 'pure_span': 30, 'integral_core_residues': 64, 'clock_period_and_sign': 480, 'point_and_conjugate': 2952, 'covariant_children': 15264, 'terminations': 144, 'relative_inverse': 2808}
+PASS CPU seconds 1.4855
