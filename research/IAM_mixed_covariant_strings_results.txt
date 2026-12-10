@@ -1,0 +1,6 @@
+group products: 14400
+all constant edge pair signed defect orders: {1: 1080, 2: 120, 3: 720, 4: 1920, 5: 1440, 6: 4320, 10: 4800}
+pure pair signed defect orders: {1: 60, 2: 120, 3: 240, 5: 480}
+four clock right factor pair signed defect orders: {1: 4, 4: 12}
+checks: {'basis_plaquettes': 57600, 'child_checks': 34224, 'flat_signed_minus': 659, 'flat_signed_plus': 693, 'flat_trajectories': 32, 'mixed_order_checks': 20448, 'variable_plaquettes': 400, 'zero_children': 4344}
+PASS; CPU wall seconds: 9.6986
