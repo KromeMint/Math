@@ -1,0 +1,20 @@
+# IAM paired fivefold holonomy and derived-series closure
+2026-12-10. Continuation of [H6/H12 bridge algebra](IAM_H6_H12_FIVEFOLD_BRIDGE_2026-12-10.md). Exact finite-group geometry, no change to existing IAM clocks, memory premises, or source modules.
+
+## Repository concurrency
+The main branch was at 8b6bab389281277ce5735181eb3b3c7ffa91862b when checked. The branch listing returned only main. The latest 20 commits include the parallel distributed geometric memory (c020712), native field selectors (f7e04f9), and boundary-conditioned geometric history (d6b97d2). The present work is a separate commutator/holonomy result, not a replacement for those modules. Branch listing and history are a snapshot, not evidence that no other sessions are working.
+
+## Algebraic result
+For each of the five Q8 frame blocks, let H be its order-24 normalizer, binary tetrahedral, and Z its center {1,-1}. Both side and diagonal fivefold bridge circuits return to H. Define the signed commutator [p,d]=p^-1 d^-1 p d. Because H/Q8 is cyclic of order 3, [H,H] is contained in Q8. Conjugation by an order-three element permutes the three quaternion axes, so commutators with pure axes produce noncentral quaternion units, whose cyclic conjugates generate Q8. Thus the derived subgroup is exactly Q8. The quotient Q8/Z is abelian, and the commutator of orthogonal pure axes is -1. Hence [Q8,Q8]=Z; [Z,Z]={1}. The derived series is H > Q8 > Z > 1.
+
+This is balanced commutator recursion, not a rule that every arbitrary higher-order holonomy becomes central. In fact [Q8,H]=Q8; mixing a second-order return with an unrestricted first-order return restores the full Q8 commutator range. Left-normed commutators do not follow the same contraction.
+
+## Exact per-block counts
+All five blocks produced identical counts. For the 576 ordered H by H endpoint pairs: 168 commutators are 1, 24 are -1, 384 have order 4. Analytic count of commuting pairs: centralizers of the two central elements have size 24, of the six pure units size 4, and of the sixteen order-3/6 elements size 6; total 2*24+6*4+16*6=168. A commutator of -1 means anticommutation; conjugation preserves real part, forcing both operands to be pure, then orthogonal. There are 6*4=24 ordered such pairs. The remaining 384 have order 4. The Q8 by Q8 census is 40 identity and 24 antipodal. The Q8 by H census is 72 identity, 24 antipodal, and 96 order-four.
+
+Each fivefold circuit has 7776 signed bridge words. In both orientations 18 endpoint elements occur 320 times and six occur 336 times. Weighted pairing of side and diagonal endpoint multiplicities yields exactly 60466176 ordered word pairs per block: 17531904 identity, 2539520 antipodal, 40394752 order-four commutators. The verifier computes these counts from 576 endpoint pairs, not by individually traversing all 60 million word pairs.
+
+Covariance-locked circuits: the six signed initial bridge choices per orientation give 36 ordered paired loops per block, with four identity and 32 order-four commutators; five distinct signed endpoints, no -1. This restricted census differs from unrestricted bridge selection. It is an exact enumeration for the representative order-five left factor of the previous clock construction, not a new clock or an atlas tick assignment.
+
+## Reproduction
+[Standalone verifier](IAM_holonomy_derived_series_standalone.py) uses standard-library Python and exact doubled golden quaternion coordinates. [Complete deterministic output](IAM_holonomy_derived_series_standalone_results.txt). Executed both the previous-module-based reference and the independent standalone version with agreement on every count. 14,400 exact quaternion products, 2,880 H24 commutator pairs, 320 Q8 pairs, 20 center pairs, 960 mixed-order pairs, 77,760 signed fivefold words, 60 locked loops, 2,880 weighted endpoint pairs, and 180 locked cross pairs. All assertions passed. Tables are only a reference verifier, not proposed IAM physical storage. No new geometry, clock, or physical timing claim. Existing files untouched.
