@@ -1,0 +1,6 @@
+path_graph 24 36 faces {4: 6, 6: 8} cycle_rank 13
+binary_faces 24 independent 17 cube_constraints_rank 7 relative_path_sign_rank 17
+bracket_expressions 120 basis_size 6 max_basis_terms 4
+exact_group_products 14400
+checks {'based_swaps': 17856, 'bracket_reconstructions': 28800, 'constant_clock_cases': 256, 'cycle_closure': 6944, 'direct_difference_checks': 240, 'nonzero_brackets': 27992, 'variable_cases': 240}
+PASS CPU seconds 2.3669
