@@ -1,0 +1,4 @@
+exact_group_products 14400
+central_face_patterns 32 edge_assignments_per_pattern 128
+checks {'central_cubes': 4096, 'clock_cubes': 64, 'clock_untransported_nonclosure': 24, 'face_payload_checks': 4416, 'frame_covariance': 480, 'jacobi_payload_checks': 736, 'nonzero_jacobi_terms': 1815, 'pure_cubes': 27000, 'pure_untransported_nonclosure': 18240, 'variable_clock_cubes': 160, 'variable_full_cubes': 160, 'variable_pure_cubes': 160, 'variable_untransported_nonclosure': 456}
+PASS CPU seconds 3.5103
