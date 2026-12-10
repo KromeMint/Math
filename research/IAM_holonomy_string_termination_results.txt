@@ -1,0 +1,3 @@
+H24 memberships by relative order: {1: 10, 2: 30, 3: 80}
+checks: {'golden_covariance': 26720, 'stride_termination': 4960, 'ordinary_criterion': 1920, 'minimal_annihilator': 1920, 'fixed_factor_necessary': 1920, 'frame_reverse_coefficients': 7680, 'rotating_factor_necessary': 1760}
+PASS
