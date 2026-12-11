@@ -1,0 +1,8 @@
+canonical labels: 1 87
+cycle lengths: [30, 30, 30, 30]
+representative and canonical tick matching vertices: 0
+phase row-sum bounds: [1, 8, 5, 7, 6, 9, 9, 9, 9, 8, 9, 7, 6, 6, 6, 1, 8, 5, 7, 6, 9, 9, 9, 9, 8, 9, 7, 6, 6, 6, 1]
+max bound: 9 signed guard bits: 4
+one-tick matrix: ((-1, 0, 1, -1, 1, 0, 0, 0), (0, -1, -1, 0, 0, 1, 0, 0), (-1, 1, 1, -1, 0, 0, 0, 0), (1, 0, -1, 0, 0, 0, 0, 0), (1, -1, -1, 0, 0, 1, 1, 0), (-1, 0, 0, -1, 1, 1, 0, 1), (2, -1, -1, 1, -1, -1, 0, -1), (-1, 1, 1, 0, -1, -2, -1, -1))
+checks: {'vertex_phase_and_inverse': 3720, 'wide_phase': 4464, 'actual_tick_seam': 144, 'bound_attainment': 31}
+PASS
