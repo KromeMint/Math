@@ -1,0 +1,7 @@
+checks {'brute_optima': 160, 'wide_roundtrip': 400, 'forward_children': 4392, 'global_content': 732, 'reverse_children': 4320, 'no_compression_controls': 4}
+kind: raw peak lane bits, normalized peak, raw lane bit-sum, normalized lane bit-sum, max abs phi exponent, max dyadic exponent
+balanced (56, 56, 367416, 365552, 2, 1)
+common_unit (117, 55, 902792, 362336, 91, 1)
+mixed_units (129, 122, 996560, 836704, 107, 1)
+dyadic (101, 77, 754616, 453688, 2, 44)
+PASS wall seconds 1.573
