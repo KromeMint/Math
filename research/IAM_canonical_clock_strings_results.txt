@@ -1,0 +1,10 @@
+checks: {'all_child_phase_states': 51606, 'inverse_jumps': 1080, 'composition_jumps': 1080, 'lane_bounds': 81216, 'direct_quaternion_children': 744, 'sharp_endpoint_pairs': 400}
+32-bit initial lanes, degree 0 tick 1080 value signed bits: 32
+32-bit initial lanes, degree 1 tick 1080 value signed bits: 43
+32-bit initial lanes, degree 5 tick 1080 value signed bits: 76
+32-bit initial lanes, degree 12 tick 1080 value signed bits: 125
+32-bit initial lanes, degree 24 tick 1080 value signed bits: 195
+PASS; verification wall seconds: 7.723
+endpoint-only degree 2 1080 single ticks ms 42.246 36 full-clock jumps ms 1.697 ratio 24.891
+endpoint-only degree 8 1080 single ticks ms 139.33 36 full-clock jumps ms 7.399 ratio 18.831
+endpoint-only degree 24 1080 single ticks ms 377.686 36 full-clock jumps ms 46.545 ratio 8.114
