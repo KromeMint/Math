@@ -1,0 +1,11 @@
+mode A cycles {30: 432, 180: 72} node shares {30: 12960, 180: 12960}
+mode B cycles {30: 864} node shares {30: 25920}
+mode AB cycles {30: 540, 90: 36, 180: 36} node shares {30: 16200, 90: 3240, 180: 6480}
+unit pair row-sum histogram {1: 4, 3: 16, 4: 108, 5: 380, 6: 1384, 7: 2240, 8: 3372, 9: 3544, 10: 2248, 11: 720, 12: 360, 13: 24} max 13 guard bits 4
+W32 degree 0 return widths {30: 32, 90: 32, 180: 32, 1080: 32} max through180 36
+W32 degree 1 return widths {30: 37, 90: 39, 180: 40, 1080: 43} max through180 43
+W32 degree 5 return widths {30: 50, 90: 58, 180: 63, 1080: 76} max through180 66
+W32 degree 12 return widths {30: 60, 90: 81, 180: 93, 1080: 125} max through180 96
+W32 degree 24 return widths {30: 62, 90: 105, 180: 131, 1080: 195} max through180 134
+checks {'route_projection': 77760, 'orbit_return': 77760, 'dense_child_vectors': 1166400, 'dense_width_lanes': 9331200, 'dense_recovered_lanes': 1866240, 'wide_unit_actions': 160}
+PASS wall seconds 8.045
